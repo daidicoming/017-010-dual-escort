@@ -1,5 +1,7 @@
 # 017 × 010 双机护航 (Dual Escort)
 
+[▶ 在线试玩 / Play online](https://daidicoming.github.io/017-010-dual-escort/)
+
 两个 Muse 一起做的小游戏：选 010 珊瑚灵动型或 017 青绿沉稳型做主机，另一位当 AI 僚机。
 
 - 键盘鼠标 / 手机拖动，自动射击
